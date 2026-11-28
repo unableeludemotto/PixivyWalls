@@ -85,12 +85,6 @@
   },
   {
     "location": "Series · English · Trending",
-    "title": "Cyberpunk: Edgerunners",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/cyberpunkedgerunners_07c451.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
     "title": "Dexter: Resurrection",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/dexterresurrection_1cca03.jpg"
@@ -118,12 +112,6 @@
     "title": "Forgotten Island",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/forgottenisland_81cfb5.jpg"
-  },
-  {
-    "location": "Series · English · Currently Running",
-    "title": "Friends",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/friends_b5f12d.jpg"
   },
   {
     "location": "Series · English · Trending",
@@ -154,6 +142,12 @@
     "title": "In the Grey",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/inthegrey_120b27.jpg"
+  },
+  {
+    "location": "Movie · English · Trending",
+    "title": "Insidious: Out of the Further",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/insidiousoutofthefur_1a8440.jpg"
   },
   {
     "location": "Movie · English · Top Rated",
@@ -210,16 +204,22 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/offcampus_fd5dff.jpg"
   },
   {
+    "location": "Series · English · Currently Running",
+    "title": "Ozark",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/ozark_174ebc.jpg"
+  },
+  {
+    "location": "Series · English · Currently Running",
+    "title": "Peaky Blinders",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/peakyblinders_1063b5.jpg"
+  },
+  {
     "location": "Series · English · Trending",
     "title": "Percy Jackson and the Olympians",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/percyjacksonandtheol_afe4f9.jpg"
-  },
-  {
-    "location": "Series · English · Currently Running",
-    "title": "Person of Interest",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/personofinterest_809963.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -306,16 +306,16 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thedogstars_7ccceb.jpg"
   },
   {
-    "location": "Movie · English · Trending",
-    "title": "The End of Oak Street",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theendofoakstreet_f53c6d.jpg"
-  },
-  {
     "location": "Series · English · Currently Running",
     "title": "The Flash",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theflash_8cce3c.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "The Gilded Age",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thegildedage_b7ecf4.jpg"
   },
   {
     "location": "Movie · English · Top Rated",
