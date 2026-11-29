@@ -6,12 +6,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/12angrymen_46147c.jpg"
   },
   {
-    "location": "Movie · English · Current Year",
-    "title": "Animals",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/animals_264a1b.jpg"
-  },
-  {
     "location": "Series · English · Top Rated",
     "title": "Arcane",
     "author": "English",
@@ -60,6 +54,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/breakingbad_062a19.jpg"
   },
   {
+    "location": "Series · English · Trending",
+    "title": "Carrie",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/carrie_8c363a.jpg"
+  },
+  {
     "location": "Series · English · Top Rated",
     "title": "Chernobyl",
     "author": "English",
@@ -78,16 +78,10 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/community_23e6ef.jpg"
   },
   {
-    "location": "Movie · English · Trending",
-    "title": "Coyote vs. Acme",
+    "location": "Series · English · Trending",
+    "title": "Cyberpunk: Edgerunners",
     "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/coyotevsacme_46ce90.jpg"
-  },
-  {
-    "location": "Movie · English · Current Year",
-    "title": "Crime 101",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/crime101_06e659.jpg"
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/cyberpunkedgerunners_07c451.jpg"
   },
   {
     "location": "Series · English · Trending",
@@ -126,22 +120,16 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/friends_b5f12d.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "FROM",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/from_1e8a49.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "Futurama",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/futurama_a39ca5.jpg"
-  },
-  {
     "location": "Movie · English · Current Year",
     "title": "GOAT",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/goat_db88ef.jpg"
+  },
+  {
+    "location": "Movie · English · Current Year",
+    "title": "Good Luck, Have Fun, Don't Die",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/goodluckhavefundontd_5d97e4.jpg"
   },
   {
     "location": "Movie · English · Trending",
@@ -154,12 +142,6 @@
     "title": "Heated Rivalry",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/heatedrivalry_1555fc.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "House of the Dragon",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/houseofthedragon_18f5dc.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -222,12 +204,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/ozark_174ebc.jpg"
   },
   {
-    "location": "Series · English · Currently Running",
-    "title": "Peaky Blinders",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/peakyblinders_1063b5.jpg"
-  },
-  {
     "location": "Series · English · Trending",
     "title": "Percy Jackson and the Olympians",
     "author": "English",
@@ -268,6 +244,12 @@
     "title": "Seinfeld",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/seinfeld_370e86.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Silo",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/silo_1bba41.jpg"
   },
   {
     "location": "Series · English · Trending",
@@ -384,6 +366,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theodyssey_780e43.jpg"
   },
   {
+    "location": "Series · English · Currently Running",
+    "title": "The Office",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theoffice_cf067c.jpg"
+  },
+  {
     "location": "Series · English · Top Rated",
     "title": "The Owl House",
     "author": "English",
@@ -406,6 +394,12 @@
     "title": "The Shawshank Redemption",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theshawshankredempti_11857d.jpg"
+  },
+  {
+    "location": "Movie · English · Current Year",
+    "title": "The Sheep Detectives",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thesheepdetectives_fb7955.jpg"
   },
   {
     "location": "Series · English · Trending",
