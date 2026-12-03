@@ -43,12 +43,6 @@
   },
   {
     "location": "Series · English · Currently Running",
-    "title": "Black Mirror",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/blackmirror_faa920.jpg"
-  },
-  {
-    "location": "Series · English · Top Rated",
     "title": "Breaking Bad",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/breakingbad_062a19.jpg"
@@ -72,18 +66,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/community_23e6ef.jpg"
   },
   {
-    "location": "Movie · English · Trending",
-    "title": "Coyote vs. Acme",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/coyotevsacme_46ce90.jpg"
-  },
-  {
-    "location": "Movie · English · Current Year",
-    "title": "Crime 101",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/crime101_06e659.jpg"
-  },
-  {
     "location": "Series · English · Trending",
     "title": "Dexter: Resurrection",
     "author": "English",
@@ -102,6 +84,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/duttonranch_775091.jpg"
   },
   {
+    "location": "Series · English · Currently Running",
+    "title": "ER",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/er_15b74d.jpg"
+  },
+  {
     "location": "Movie · English · Current Year",
     "title": "Evil Dead Burn",
     "author": "English",
@@ -109,9 +97,15 @@
   },
   {
     "location": "Movie · English · Trending",
-    "title": "Forgotten Island",
+    "title": "Fall 2: Deadpoint",
     "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/forgottenisland_81cfb5.jpg"
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/fall2deadpoint_ed7253.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "FBI",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/fbi_02ab5d.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -151,6 +145,12 @@
   },
   {
     "location": "Movie · English · Current Year",
+    "title": "Hokum",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/hokum_828d88.jpg"
+  },
+  {
+    "location": "Movie · English · Current Year",
     "title": "In the Grey",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/inthegrey_120b27.jpg"
@@ -163,9 +163,9 @@
   },
   {
     "location": "Series · English · Currently Running",
-    "title": "Law & Order: Special Victims Unit",
+    "title": "Locke & Key",
     "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/laworderspecialvicti_825c46.jpg"
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/lockekey_989c79.jpg"
   },
   {
     "location": "Series · English · Trending",
@@ -252,12 +252,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/schindlerslist_5c91f7.jpg"
   },
   {
-    "location": "Series · English · Currently Running",
-    "title": "Seinfeld",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/seinfeld_370e86.jpg"
-  },
-  {
     "location": "Series · English · Trending",
     "title": "South Park",
     "author": "English",
@@ -268,18 +262,6 @@
     "title": "Spider-Man: Brand New Day",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/spidermanbrandnewday_5ec8bd.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "SpongeBob SquarePants",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/spongebobsquarepants_4b3e12.jpg"
-  },
-  {
-    "location": "Series · English · Currently Running",
-    "title": "Supernatural",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/supernatural_466108.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -340,6 +322,18 @@
     "title": "The Hunger Games: Sunrise on the Reaping",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thehungergamessunris_16a29d.jpg"
+  },
+  {
+    "location": "Movie · English · Trending",
+    "title": "The Invite",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theinvite_50d6f5.jpg"
+  },
+  {
+    "location": "Series · English · Currently Running",
+    "title": "The Last Kingdom",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thelastkingdom_8ccdd6.jpg"
   },
   {
     "location": "Movie · English · Top Rated",
@@ -460,6 +454,12 @@
     "title": "War Machine",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/warmachine_0420fd.jpg"
+  },
+  {
+    "location": "Movie · English · Trending",
+    "title": "Whalefall",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/whalefall_332a80.jpg"
   },
   {
     "location": "Movie · English · Trending",
