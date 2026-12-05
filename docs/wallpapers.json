@@ -67,15 +67,15 @@
   },
   {
     "location": "Series · English · Trending",
+    "title": "Cyberpunk: Edgerunners",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/cyberpunkedgerunners_07c451.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
     "title": "Dexter: Resurrection",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/dexterresurrection_1cca03.jpg"
-  },
-  {
-    "location": "Movie · English · Trending",
-    "title": "Digger",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/digger_1f06b4.jpg"
   },
   {
     "location": "Series · English · Top Rated",
@@ -102,22 +102,10 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/evildeadburn_9cb927.jpg"
   },
   {
-    "location": "Movie · English · Trending",
-    "title": "Fall 2: Deadpoint",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/fall2deadpoint_ed7253.jpg"
-  },
-  {
     "location": "Series · English · Trending",
     "title": "Family Guy",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/familyguy_f5f13f.jpg"
-  },
-  {
-    "location": "Movie · English · Trending",
-    "title": "Forgotten Island",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/forgottenisland_81cfb5.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -136,6 +124,12 @@
     "title": "GOAT",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/goat_db88ef.jpg"
+  },
+  {
+    "location": "Movie · English · Trending",
+    "title": "Heart of the Beast",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/heartofthebeast_5aa0bf.jpg"
   },
   {
     "location": "Series · English · Top Rated",
@@ -198,6 +192,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mobland_b0cb84.jpg"
   },
   {
+    "location": "Movie · English · Trending",
+    "title": "Obsession",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/obsession_a7320d.jpg"
+  },
+  {
     "location": "Series · English · Top Rated",
     "title": "Off Campus",
     "author": "English",
@@ -220,6 +220,12 @@
     "title": "Percy Jackson and the Olympians",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/percyjacksonandtheol_afe4f9.jpg"
+  },
+  {
+    "location": "Movie · English · Trending",
+    "title": "Practical Magic 2",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/practicalmagic2_400740.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -276,7 +282,7 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/sweetpea_52dbb3.jpg"
   },
   {
-    "location": "Series · English · Trending",
+    "location": "Series · English · Top Rated",
     "title": "The Chosen",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thechosen_799c5b.jpg"
