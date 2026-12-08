@@ -72,12 +72,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/community_23e6ef.jpg"
   },
   {
-    "location": "Movie · English · Trending",
-    "title": "Coyote vs. Acme",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/coyotevsacme_46ce90.jpg"
-  },
-  {
     "location": "Series · English · Trending",
     "title": "Dexter: Resurrection",
     "author": "English",
@@ -100,12 +94,6 @@
     "title": "Evil Dead Burn",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/evildeadburn_9cb927.jpg"
-  },
-  {
-    "location": "Series · English · Currently Running",
-    "title": "Friends",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/friends_b5f12d.jpg"
   },
   {
     "location": "Series · English · Trending",
@@ -168,12 +156,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/lockekey_989c79.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "Marshals",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/marshals_b900a9.jpg"
-  },
-  {
     "location": "Movie · English · Current Year",
     "title": "Masters of the Universe",
     "author": "English",
@@ -186,7 +168,7 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mercy_d50ab3.jpg"
   },
   {
-    "location": "Movie · English · Top Rated",
+    "location": "Movie · English · Trending",
     "title": "Michael",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/michael_8fb3af.jpg"
@@ -196,6 +178,12 @@
     "title": "MobLand",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mobland_b0cb84.jpg"
+  },
+  {
+    "location": "Series · English · Currently Running",
+    "title": "NCIS",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/ncis_80dbc1.jpg"
   },
   {
     "location": "Movie · English · Trending",
@@ -208,6 +196,12 @@
     "title": "Off Campus",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/offcampus_fd5dff.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Only Murders in the Building",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/onlymurdersinthebuil_47a959.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -271,6 +265,12 @@
   },
   {
     "location": "Series · English · Trending",
+    "title": "SpongeBob SquarePants",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/spongebobsquarepants_4b3e12.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
     "title": "Strike",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/strike_00f7d0.jpg"
@@ -306,12 +306,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thedogstars_7ccceb.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "The Gilded Age",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thegildedage_b7ecf4.jpg"
-  },
-  {
     "location": "Movie · English · Top Rated",
     "title": "The Godfather",
     "author": "English",
@@ -340,12 +334,6 @@
     "title": "The Invite",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theinvite_50d6f5.jpg"
-  },
-  {
-    "location": "Movie · English · Current Year",
-    "title": "The Last Sunrise",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thelastsunrise_70423f.jpg"
   },
   {
     "location": "Movie · English · Top Rated",
@@ -396,6 +384,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thepitt_7210b1.jpg"
   },
   {
+    "location": "Movie · English · Current Year",
+    "title": "The Rip",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/therip_e75569.jpg"
+  },
+  {
     "location": "Series · English · Currently Running",
     "title": "The Rookie",
     "author": "English",
@@ -414,10 +408,10 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thesheepdetectives_fb7955.jpg"
   },
   {
-    "location": "Movie · English · Trending",
-    "title": "The Social Reckoning",
+    "location": "Series · English · Trending",
+    "title": "The Simpsons",
     "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thesocialreckoning_c8ab1d.jpg"
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thesimpsons_ed8b67.jpg"
   },
   {
     "location": "Series · English · Top Rated",
@@ -478,12 +472,6 @@
     "title": "X-Men '97",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/xmen97_f073f2.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "Yellowjackets",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/yellowjackets_dbf02b.jpg"
   },
   {
     "location": "Movie · Hindi · Top Rated",
