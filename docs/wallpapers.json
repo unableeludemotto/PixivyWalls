@@ -78,16 +78,16 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/dexterresurrection_1cca03.jpg"
   },
   {
+    "location": "Movie · English · Trending",
+    "title": "Digger",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/digger_1f06b4.jpg"
+  },
+  {
     "location": "Series · English · Top Rated",
     "title": "Dutton Ranch",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/duttonranch_775091.jpg"
-  },
-  {
-    "location": "Movie · English · Trending",
-    "title": "Ebenezer",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/ebenezer_f1904d.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -114,10 +114,22 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/goat_db88ef.jpg"
   },
   {
+    "location": "Movie · English · Trending",
+    "title": "Heart of the Beast",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/heartofthebeast_5aa0bf.jpg"
+  },
+  {
     "location": "Series · English · Top Rated",
     "title": "Heated Rivalry",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/heatedrivalry_1555fc.jpg"
+  },
+  {
+    "location": "Movie · English · Current Year",
+    "title": "Hokum",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/hokum_828d88.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -246,12 +258,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/schindlerslist_5c91f7.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "South Park",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/southpark_7db461.jpg"
-  },
-  {
     "location": "Movie · English · Current Year",
     "title": "Spider-Man: Brand New Day",
     "author": "English",
@@ -274,6 +280,12 @@
     "title": "Swapped",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/swapped_d3e6f8.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Sweetpea",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/sweetpea_52dbb3.jpg"
   },
   {
     "location": "Series · English · Trending",
@@ -396,12 +408,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thesheepdetectives_fb7955.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "The Simpsons",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thesimpsons_ed8b67.jpg"
-  },
-  {
     "location": "Series · English · Top Rated",
     "title": "The Sopranos",
     "author": "English",
@@ -424,12 +430,6 @@
     "title": "The Wrecking Crew",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thewreckingcrew_065b63.jpg"
-  },
-  {
-    "location": "Movie · English · Trending",
-    "title": "Toy Story 5",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/toystory5_3894ab.jpg"
   },
   {
     "location": "Series · English · Trending",
@@ -472,6 +472,12 @@
     "title": "X-Men '97",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/xmen97_f073f2.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Yellowjackets",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/yellowjackets_dbf02b.jpg"
   },
   {
     "location": "Movie · Hindi · Top Rated",
