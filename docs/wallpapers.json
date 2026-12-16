@@ -55,6 +55,12 @@
   },
   {
     "location": "Series · English · Currently Running",
+    "title": "Blue Bloods",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/bluebloods_9192b6.jpg"
+  },
+  {
+    "location": "Series · English · Top Rated",
     "title": "Breaking Bad",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/breakingbad_062a19.jpg"
@@ -106,6 +112,12 @@
     "title": "FROM",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/from_1e8a49.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Ghosts",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/ghosts_8cecb5.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -240,12 +252,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/smallville_e5a69c.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "South Park",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/southpark_7db461.jpg"
-  },
-  {
     "location": "Movie · English · Current Year",
     "title": "Spider-Man: Brand New Day",
     "author": "English",
@@ -292,12 +298,6 @@
     "title": "The Dark Knight",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thedarkknight_98b688.jpg"
-  },
-  {
-    "location": "Movie · English · Trending",
-    "title": "The Dog Stars",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thedogstars_7ccceb.jpg"
   },
   {
     "location": "Movie · English · Top Rated",
@@ -426,16 +426,16 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thunderbolts_c0daf1.jpg"
   },
   {
-    "location": "Movie · English · Trending",
-    "title": "Toy Story 5",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/toystory5_3894ab.jpg"
-  },
-  {
     "location": "Series · English · Trending",
     "title": "Tulsa King",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/tulsaking_319d48.jpg"
+  },
+  {
+    "location": "Movie · English · Trending",
+    "title": "Verity",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/verity_d7c561.jpg"
   },
   {
     "location": "Series · English · Trending",
@@ -454,6 +454,12 @@
     "title": "Whalefall",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/whalefall_332a80.jpg"
+  },
+  {
+    "location": "Movie · English · Trending",
+    "title": "Wild Horse Nine",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/wildhorsenine_71a1f0.jpg"
   },
   {
     "location": "Movie · English · Trending",
