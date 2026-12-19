@@ -48,7 +48,7 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/bettercallsaul_e91ea5.jpg"
   },
   {
-    "location": "Series · English · Currently Running",
+    "location": "Series · English · Top Rated",
     "title": "Breaking Bad",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/breakingbad_062a19.jpg"
@@ -58,6 +58,12 @@
     "title": "Chernobyl",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/chernobyl_f9e199.jpg"
+  },
+  {
+    "location": "Series · English · Currently Running",
+    "title": "Chicago Fire",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/chicagofire_5d821f.jpg"
   },
   {
     "location": "Movie · English · Trending",
@@ -109,15 +115,15 @@
   },
   {
     "location": "Series · English · Currently Running",
+    "title": "Friends",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/friends_b5f12d.jpg"
+  },
+  {
+    "location": "Series · English · Currently Running",
     "title": "FROM",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/from_1e8a49.jpg"
-  },
-  {
-    "location": "Movie · English · Current Year",
-    "title": "GOAT",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/goat_db88ef.jpg"
   },
   {
     "location": "Series · English · Top Rated",
@@ -132,10 +138,16 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/house_9bac71.jpg"
   },
   {
-    "location": "Movie · English · Current Year",
-    "title": "In the Grey",
+    "location": "Series · English · Trending",
+    "title": "House of the Dragon",
     "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/inthegrey_120b27.jpg"
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/houseofthedragon_18f5dc.jpg"
+  },
+  {
+    "location": "Movie · English · Current Year",
+    "title": "Insidious: Out of the Further",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/insidiousoutofthefur_1a8440.jpg"
   },
   {
     "location": "Movie · English · Top Rated",
@@ -166,6 +178,12 @@
     "title": "MobLand",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mobland_b0cb84.jpg"
+  },
+  {
+    "location": "Movie · English · Trending",
+    "title": "Mutiny",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mutiny_847b83.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -240,12 +258,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/sesamestreet_770ef2.jpg"
   },
   {
-    "location": "Series · English · Currently Running",
-    "title": "Smallville",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/smallville_e5a69c.jpg"
-  },
-  {
     "location": "Series · English · Trending",
     "title": "South Park",
     "author": "English",
@@ -258,16 +270,16 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/spidermanbrandnewday_5ec8bd.jpg"
   },
   {
+    "location": "Series · English · Trending",
+    "title": "SpongeBob SquarePants",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/spongebobsquarepants_4b3e12.jpg"
+  },
+  {
     "location": "Movie · English · Current Year",
     "title": "Steps",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/steps_7a09f4.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "Strike",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/strike_00f7d0.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -300,12 +312,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thedarkknight_98b688.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "The Gilded Age",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thegildedage_b7ecf4.jpg"
-  },
-  {
     "location": "Movie · English · Top Rated",
     "title": "The Godfather",
     "author": "English",
@@ -328,6 +334,12 @@
     "title": "The Hunger Games: Sunrise on the Reaping",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thehungergamessunris_16a29d.jpg"
+  },
+  {
+    "location": "Movie · English · Current Year",
+    "title": "The Last Sunrise",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thelastsunrise_70423f.jpg"
   },
   {
     "location": "Movie · English · Top Rated",
@@ -418,12 +430,6 @@
     "title": "The Wrecking Crew",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thewreckingcrew_065b63.jpg"
-  },
-  {
-    "location": "Movie · English · Trending",
-    "title": "Thunderbolts*",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thunderbolts_c0daf1.jpg"
   },
   {
     "location": "Movie · English · Trending",
