@@ -138,12 +138,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/house_9bac71.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "House of the Dragon",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/houseofthedragon_18f5dc.jpg"
-  },
-  {
     "location": "Movie · English · Current Year",
     "title": "Insidious: Out of the Further",
     "author": "English",
@@ -178,12 +172,6 @@
     "title": "MobLand",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mobland_b0cb84.jpg"
-  },
-  {
-    "location": "Movie · English · Trending",
-    "title": "Mutiny",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mutiny_847b83.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -280,6 +268,12 @@
     "title": "Steps",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/steps_7a09f4.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Strike",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/strike_00f7d0.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -433,15 +427,21 @@
   },
   {
     "location": "Movie · English · Trending",
-    "title": "Toy Story 5",
+    "title": "Thunderbolts*",
     "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/toystory5_3894ab.jpg"
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thunderbolts_c0daf1.jpg"
   },
   {
     "location": "Series · English · Trending",
     "title": "Tulsa King",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/tulsaking_319d48.jpg"
+  },
+  {
+    "location": "Movie · English · Trending",
+    "title": "Verity",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/verity_d7c561.jpg"
   },
   {
     "location": "Series · English · Currently Running",
