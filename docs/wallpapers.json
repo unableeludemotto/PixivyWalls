@@ -6,12 +6,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/12angrymen_46147c.jpg"
   },
   {
-    "location": "Movie · English · Current Year",
-    "title": "28 Years Later: The Bone Temple",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/28yearslaterthebonet_cb3c42.jpg"
-  },
-  {
     "location": "Series · English · Top Rated",
     "title": "Arcane",
     "author": "English",
@@ -48,7 +42,7 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/bettercallsaul_e91ea5.jpg"
   },
   {
-    "location": "Series · English · Top Rated",
+    "location": "Series · English · Currently Running",
     "title": "Breaking Bad",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/breakingbad_062a19.jpg"
@@ -64,6 +58,18 @@
     "title": "Clayface",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/clayface_04987f.jpg"
+  },
+  {
+    "location": "Movie · English · Trending",
+    "title": "Coyote vs. Acme",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/coyotevsacme_46ce90.jpg"
+  },
+  {
+    "location": "Movie · English · Current Year",
+    "title": "Crime 101",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/crime101_06e659.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -106,6 +112,12 @@
     "title": "Evil Dead Burn",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/evildeadburn_9cb927.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Family Guy",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/familyguy_f5f13f.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -168,13 +180,19 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mastersoftheuniverse_e8ff54.jpg"
   },
   {
+    "location": "Series · English · Trending",
+    "title": "Mayfair Witches",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mayfairwitches_5118c2.jpg"
+  },
+  {
     "location": "Movie · English · Top Rated",
     "title": "Michael",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/michael_8fb3af.jpg"
   },
   {
-    "location": "Series · English · Top Rated",
+    "location": "Series · English · Trending",
     "title": "MobLand",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mobland_b0cb84.jpg"
@@ -202,18 +220,6 @@
     "title": "Only Murders in the Building",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/onlymurdersinthebuil_47a959.jpg"
-  },
-  {
-    "location": "Series · English · Currently Running",
-    "title": "PAW Patrol",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/pawpatrol_b653f7.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "Percy Jackson and the Olympians",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/percyjacksonandtheol_afe4f9.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -390,7 +396,7 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theowlhouse_d2c8aa.jpg"
   },
   {
-    "location": "Series · English · Trending",
+    "location": "Series · English · Top Rated",
     "title": "The Pitt",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thepitt_7210b1.jpg"
@@ -463,6 +469,12 @@
   },
   {
     "location": "Movie · English · Trending",
+    "title": "Whalefall",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/whalefall_332a80.jpg"
+  },
+  {
+    "location": "Movie · English · Trending",
     "title": "Wildwood",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/wildwood_e865a5.jpg"
@@ -472,12 +484,6 @@
     "title": "X-Men '97",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/xmen97_f073f2.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "Yellowjackets",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/yellowjackets_dbf02b.jpg"
   },
   {
     "location": "Movie · Hindi · Top Rated",
