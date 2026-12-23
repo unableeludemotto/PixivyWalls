@@ -30,6 +30,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/backrooms_99b20f.jpg"
   },
   {
+    "location": "Series · English · Trending",
+    "title": "Bad Monkey",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/badmonkey_eaccb4.jpg"
+  },
+  {
     "location": "Movie · English · Top Rated",
     "title": "Batman: Knightfall Part 1: Knightfall",
     "author": "English",
@@ -58,18 +64,6 @@
     "title": "Clayface",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/clayface_04987f.jpg"
-  },
-  {
-    "location": "Movie · English · Trending",
-    "title": "Coyote vs. Acme",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/coyotevsacme_46ce90.jpg"
-  },
-  {
-    "location": "Movie · English · Current Year",
-    "title": "Crime 101",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/crime101_06e659.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -114,12 +108,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/evildeadburn_9cb927.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "Family Guy",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/familyguy_f5f13f.jpg"
-  },
-  {
     "location": "Series · English · Currently Running",
     "title": "Friends",
     "author": "English",
@@ -142,6 +130,12 @@
     "title": "House",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/house_9bac71.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "House of the Dragon",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/houseofthedragon_18f5dc.jpg"
   },
   {
     "location": "Movie · English · Trending",
@@ -180,19 +174,13 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mastersoftheuniverse_e8ff54.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "Mayfair Witches",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mayfairwitches_5118c2.jpg"
-  },
-  {
     "location": "Movie · English · Top Rated",
     "title": "Michael",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/michael_8fb3af.jpg"
   },
   {
-    "location": "Series · English · Trending",
+    "location": "Series · English · Top Rated",
     "title": "MobLand",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mobland_b0cb84.jpg"
@@ -234,6 +222,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/pulpfiction_1e45d5.jpg"
   },
   {
+    "location": "Movie · English · Current Year",
+    "title": "Ray Gunn",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/raygunn_e7bf6a.jpg"
+  },
+  {
     "location": "Movie · English · Trending",
     "title": "Resident Evil",
     "author": "English",
@@ -264,16 +258,16 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/sesamestreet_770ef2.jpg"
   },
   {
+    "location": "Series · English · Trending",
+    "title": "South Park",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/southpark_7db461.jpg"
+  },
+  {
     "location": "Movie · English · Current Year",
     "title": "Spider-Man: Brand New Day",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/spidermanbrandnewday_5ec8bd.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "SpongeBob SquarePants",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/spongebobsquarepants_4b3e12.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -396,7 +390,7 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theowlhouse_d2c8aa.jpg"
   },
   {
-    "location": "Series · English · Top Rated",
+    "location": "Series · English · Trending",
     "title": "The Pitt",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thepitt_7210b1.jpg"
@@ -438,12 +432,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thewreckingcrew_065b63.jpg"
   },
   {
-    "location": "Movie · English · Trending",
-    "title": "Toy Story 5",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/toystory5_3894ab.jpg"
-  },
-  {
     "location": "Series · English · Trending",
     "title": "Tulsa King",
     "author": "English",
@@ -466,12 +454,6 @@
     "title": "War Machine",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/warmachine_0420fd.jpg"
-  },
-  {
-    "location": "Movie · English · Trending",
-    "title": "Whalefall",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/whalefall_332a80.jpg"
   },
   {
     "location": "Movie · English · Trending",
