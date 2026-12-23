@@ -6,6 +6,18 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/12angrymen_46147c.jpg"
   },
   {
+    "location": "Movie · English · Current Year",
+    "title": "28 Years Later: The Bone Temple",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/28yearslaterthebonet_cb3c42.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Ahsoka",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/ahsoka_f70c54.jpg"
+  },
+  {
     "location": "Series · English · Top Rated",
     "title": "Arcane",
     "author": "English",
@@ -109,15 +121,15 @@
   },
   {
     "location": "Series · English · Currently Running",
-    "title": "Friends",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/friends_b5f12d.jpg"
-  },
-  {
-    "location": "Series · English · Currently Running",
     "title": "FROM",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/from_1e8a49.jpg"
+  },
+  {
+    "location": "Movie · English · Current Year",
+    "title": "GOAT",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/goat_db88ef.jpg"
   },
   {
     "location": "Series · English · Top Rated",
@@ -145,12 +157,6 @@
   },
   {
     "location": "Movie · English · Current Year",
-    "title": "In the Grey",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/inthegrey_120b27.jpg"
-  },
-  {
-    "location": "Movie · English · Current Year",
     "title": "Insidious: Out of the Further",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/insidiousoutofthefur_1a8440.jpg"
@@ -174,13 +180,13 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mastersoftheuniverse_e8ff54.jpg"
   },
   {
-    "location": "Movie · English · Top Rated",
+    "location": "Movie · English · Trending",
     "title": "Michael",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/michael_8fb3af.jpg"
   },
   {
-    "location": "Series · English · Top Rated",
+    "location": "Series · English · Trending",
     "title": "MobLand",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mobland_b0cb84.jpg"
@@ -208,6 +214,18 @@
     "title": "Only Murders in the Building",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/onlymurdersinthebuil_47a959.jpg"
+  },
+  {
+    "location": "Series · English · Currently Running",
+    "title": "PAW Patrol",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/pawpatrol_b653f7.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Percy Jackson and the Olympians",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/percyjacksonandtheol_afe4f9.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -258,12 +276,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/sesamestreet_770ef2.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "South Park",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/southpark_7db461.jpg"
-  },
-  {
     "location": "Movie · English · Current Year",
     "title": "Spider-Man: Brand New Day",
     "author": "English",
@@ -274,12 +286,6 @@
     "title": "Steps",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/steps_7a09f4.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "Strike",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/strike_00f7d0.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -316,12 +322,6 @@
     "title": "The Dark Knight",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thedarkknight_98b688.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "The Gilded Age",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thegildedage_b7ecf4.jpg"
   },
   {
     "location": "Movie · English · Top Rated",
@@ -426,16 +426,22 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thesopranos_0d167f.jpg"
   },
   {
-    "location": "Movie · English · Current Year",
-    "title": "The Wrecking Crew",
+    "location": "Movie · English · Trending",
+    "title": "Toy Story 5",
     "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thewreckingcrew_065b63.jpg"
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/toystory5_3894ab.jpg"
   },
   {
     "location": "Series · English · Trending",
     "title": "Tulsa King",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/tulsaking_319d48.jpg"
+  },
+  {
+    "location": "Movie · English · Current Year",
+    "title": "Verity",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/verity_d7c561.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -450,16 +456,10 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/visionquest_f9a985.jpg"
   },
   {
-    "location": "Movie · English · Current Year",
-    "title": "War Machine",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/warmachine_0420fd.jpg"
-  },
-  {
     "location": "Movie · English · Trending",
-    "title": "Wildwood",
+    "title": "Wild Horse Nine",
     "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/wildwood_e865a5.jpg"
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/wildhorsenine_71a1f0.jpg"
   },
   {
     "location": "Series · English · Top Rated",
