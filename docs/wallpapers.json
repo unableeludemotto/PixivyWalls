@@ -12,12 +12,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/28yearslaterthebonet_cb3c42.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "Ahsoka",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/ahsoka_f70c54.jpg"
-  },
-  {
     "location": "Series · English · Top Rated",
     "title": "Arcane",
     "author": "English",
@@ -114,6 +108,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/ebenezer_f1904d.jpg"
   },
   {
+    "location": "Series · English · Trending",
+    "title": "Emily in Paris",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/emilyinparis_376a7a.jpg"
+  },
+  {
     "location": "Movie · English · Current Year",
     "title": "Evil Dead Burn",
     "author": "English",
@@ -142,12 +142,6 @@
     "title": "House",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/house_9bac71.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "House of the Dragon",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/houseofthedragon_18f5dc.jpg"
   },
   {
     "location": "Movie · English · Trending",
@@ -180,13 +174,13 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mastersoftheuniverse_e8ff54.jpg"
   },
   {
-    "location": "Movie · English · Trending",
+    "location": "Movie · English · Top Rated",
     "title": "Michael",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/michael_8fb3af.jpg"
   },
   {
-    "location": "Series · English · Trending",
+    "location": "Series · English · Top Rated",
     "title": "MobLand",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mobland_b0cb84.jpg"
@@ -220,12 +214,6 @@
     "title": "PAW Patrol",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/pawpatrol_b653f7.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "Percy Jackson and the Olympians",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/percyjacksonandtheol_afe4f9.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -276,6 +264,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/sesamestreet_770ef2.jpg"
   },
   {
+    "location": "Series · English · Trending",
+    "title": "South Park",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/southpark_7db461.jpg"
+  },
+  {
     "location": "Movie · English · Current Year",
     "title": "Spider-Man: Brand New Day",
     "author": "English",
@@ -322,6 +316,12 @@
     "title": "The Dark Knight",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thedarkknight_98b688.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "The Gilded Age",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thegildedage_b7ecf4.jpg"
   },
   {
     "location": "Movie · English · Top Rated",
@@ -457,15 +457,21 @@
   },
   {
     "location": "Movie · English · Trending",
-    "title": "Wild Horse Nine",
+    "title": "Wildwood",
     "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/wildhorsenine_71a1f0.jpg"
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/wildwood_e865a5.jpg"
   },
   {
     "location": "Series · English · Top Rated",
     "title": "X-Men '97",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/xmen97_f073f2.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Yellowjackets",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/yellowjackets_dbf02b.jpg"
   },
   {
     "location": "Movie · Hindi · Top Rated",
