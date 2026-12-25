@@ -114,12 +114,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/evildeadburn_9cb927.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "Family Guy",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/familyguy_f5f13f.jpg"
-  },
-  {
     "location": "Series · English · Currently Running",
     "title": "Friends",
     "author": "English",
@@ -148,6 +142,12 @@
     "title": "House",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/house_9bac71.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "House of the Dragon",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/houseofthedragon_18f5dc.jpg"
   },
   {
     "location": "Movie · English · Trending",
@@ -420,12 +420,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thesopranos_0d167f.jpg"
   },
   {
-    "location": "Movie · English · Trending",
-    "title": "Toy Story 5",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/toystory5_3894ab.jpg"
-  },
-  {
     "location": "Series · English · Trending",
     "title": "Tulsa King",
     "author": "English",
@@ -460,6 +454,12 @@
     "title": "X-Men '97",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/xmen97_f073f2.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Yellowjackets",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/yellowjackets_dbf02b.jpg"
   },
   {
     "location": "Movie · Hindi · Top Rated",
