@@ -6,6 +6,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/12angrymen_46147c.jpg"
   },
   {
+    "location": "Movie · English · Current Year",
+    "title": "28 Years Later: The Bone Temple",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/28yearslaterthebonet_cb3c42.jpg"
+  },
+  {
     "location": "Series · English · Top Rated",
     "title": "Arcane",
     "author": "English",
@@ -58,12 +64,6 @@
     "title": "Clayface",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/clayface_04987f.jpg"
-  },
-  {
-    "location": "Movie · English · Current Year",
-    "title": "Crime 101",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/crime101_06e659.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -136,6 +136,12 @@
     "title": "Goliath",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/goliath_f140ce.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Harry Potter",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/harrypotter_1ea91d.jpg"
   },
   {
     "location": "Series · English · Top Rated",
@@ -247,15 +253,21 @@
   },
   {
     "location": "Series · English · Currently Running",
-    "title": "Seinfeld",
+    "title": "Shameless",
     "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/seinfeld_370e86.jpg"
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/shameless_cd7e41.jpg"
   },
   {
     "location": "Series · English · Trending",
     "title": "Silo",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/silo_1bba41.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "South Park",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/southpark_7db461.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -282,12 +294,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/swapped_d3e6f8.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "Ted Lasso",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/tedlasso_ee52df.jpg"
-  },
-  {
     "location": "Series · English · Currently Running",
     "title": "The Amazing World of Gumball",
     "author": "English",
@@ -300,7 +306,7 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thebody_7b1e65.jpg"
   },
   {
-    "location": "Series · English · Trending",
+    "location": "Series · English · Top Rated",
     "title": "The Chosen",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thechosen_799c5b.jpg"
@@ -384,7 +390,7 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theowlhouse_d2c8aa.jpg"
   },
   {
-    "location": "Series · English · Top Rated",
+    "location": "Series · English · Trending",
     "title": "The Pitt",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thepitt_7210b1.jpg"
