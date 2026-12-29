@@ -78,7 +78,7 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/dexter_fd7c3d.jpg"
   },
   {
-    "location": "Series · English · Currently Running",
+    "location": "Series · English · Trending",
     "title": "Dexter: Resurrection",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/dexterresurrection_1cca03.jpg"
@@ -108,7 +108,7 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/ebenezer_f1904d.jpg"
   },
   {
-    "location": "Series · English · Trending",
+    "location": "Series · English · Currently Running",
     "title": "Emily in Paris",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/emilyinparis_376a7a.jpg"
@@ -174,6 +174,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/interstellar_584e66.jpg"
   },
   {
+    "location": "Series · English · Trending",
+    "title": "Lanterns",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/lanterns_43ac88.jpg"
+  },
+  {
     "location": "Series · English · Currently Running",
     "title": "Law & Order: Special Victims Unit",
     "author": "English",
@@ -192,7 +198,7 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/michael_8fb3af.jpg"
   },
   {
-    "location": "Series · English · Top Rated",
+    "location": "Series · English · Trending",
     "title": "MobLand",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/mobland_b0cb84.jpg"
@@ -220,6 +226,12 @@
     "title": "Only Murders in the Building",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/onlymurdersinthebuil_47a959.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Percy Jackson and the Olympians",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/percyjacksonandtheol_afe4f9.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -259,33 +271,15 @@
   },
   {
     "location": "Series · English · Currently Running",
-    "title": "Seinfeld",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/seinfeld_370e86.jpg"
-  },
-  {
-    "location": "Series · English · Currently Running",
     "title": "Shameless",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/shameless_cd7e41.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "South Park",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/southpark_7db461.jpg"
   },
   {
     "location": "Movie · English · Current Year",
     "title": "Spider-Man: Brand New Day",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/spidermanbrandnewday_5ec8bd.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "SpongeBob SquarePants",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/spongebobsquarepants_4b3e12.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -360,12 +354,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thehungergamessunris_16a29d.jpg"
   },
   {
-    "location": "Movie · English · Trending",
-    "title": "The Invite",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theinvite_50d6f5.jpg"
-  },
-  {
     "location": "Movie · English · Top Rated",
     "title": "The Lord of the Rings: The Return of the King",
     "author": "English",
@@ -388,6 +376,12 @@
     "title": "The Odyssey",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theodyssey_780e43.jpg"
+  },
+  {
+    "location": "Series · English · Currently Running",
+    "title": "The Office",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theoffice_cf067c.jpg"
   },
   {
     "location": "Series · English · Top Rated",
