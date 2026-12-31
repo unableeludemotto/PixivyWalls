@@ -36,6 +36,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/backrooms_99b20f.jpg"
   },
   {
+    "location": "Series · English · Trending",
+    "title": "Bad Monkey",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/badmonkey_eaccb4.jpg"
+  },
+  {
     "location": "Movie · English · Top Rated",
     "title": "Batman: Knightfall Part 1: Knightfall",
     "author": "English",
@@ -112,12 +118,6 @@
     "title": "Emily in Paris",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/emilyinparis_376a7a.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "Euphoria",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/euphoria_a7d00d.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -282,6 +282,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/shameless_cd7e41.jpg"
   },
   {
+    "location": "Series · English · Trending",
+    "title": "South Park",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/southpark_7db461.jpg"
+  },
+  {
     "location": "Movie · English · Current Year",
     "title": "Spider-Man: Brand New Day",
     "author": "English",
@@ -292,12 +298,6 @@
     "title": "Steps",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/steps_7a09f4.jpg"
-  },
-  {
-    "location": "Series · English · Trending",
-    "title": "Stranger Things",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/strangerthings_1d3ce6.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -312,16 +312,16 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/swapped_d3e6f8.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "Ted Lasso",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/tedlasso_ee52df.jpg"
-  },
-  {
     "location": "Series · English · Currently Running",
     "title": "The Amazing World of Gumball",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theamazingworldofgum_448445.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "The Body",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thebody_7b1e65.jpg"
   },
   {
     "location": "Series · English · Top Rated",
@@ -366,10 +366,22 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thehungergamessunris_16a29d.jpg"
   },
   {
+    "location": "Movie · English · Trending",
+    "title": "The Invite",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theinvite_50d6f5.jpg"
+  },
+  {
     "location": "Movie · English · Top Rated",
     "title": "The Lord of the Rings: The Return of the King",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thelordoftheringsthe_922d44.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "The Lord of the Rings: The Rings of Power",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thelordoftheringsthe_5acc1c.jpg"
   },
   {
     "location": "Series · English · Currently Running",
