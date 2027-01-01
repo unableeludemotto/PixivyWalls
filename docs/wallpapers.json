@@ -12,12 +12,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/28yearslaterthebonet_cb3c42.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "A Knight of the Seven Kingdoms",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/aknightofthesevenkin_ebef89.jpg"
-  },
-  {
     "location": "Series · English · Top Rated",
     "title": "Arcane",
     "author": "English",
@@ -120,10 +114,10 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/emilyinparis_376a7a.jpg"
   },
   {
-    "location": "Series · English · Currently Running",
-    "title": "Friends",
+    "location": "Movie · English · Current Year",
+    "title": "Evil Dead Burn",
     "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/friends_b5f12d.jpg"
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/evildeadburn_9cb927.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -132,10 +126,10 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/from_1e8a49.jpg"
   },
   {
-    "location": "Movie · English · Current Year",
-    "title": "GOAT",
+    "location": "Series · English · Trending",
+    "title": "Futurama",
     "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/goat_db88ef.jpg"
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/futurama_a39ca5.jpg"
   },
   {
     "location": "Series · English · Currently Running",
@@ -162,6 +156,12 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/house_9bac71.jpg"
   },
   {
+    "location": "Movie · English · Trending",
+    "title": "I Play Rocky",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/iplayrocky_6c8bc7.jpg"
+  },
+  {
     "location": "Movie · English · Current Year",
     "title": "Insidious: Out of the Further",
     "author": "English",
@@ -178,6 +178,12 @@
     "title": "Law & Order: Special Victims Unit",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/laworderspecialvicti_825c46.jpg"
+  },
+  {
+    "location": "Series · English · Trending",
+    "title": "Marshals",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/marshals_b900a9.jpg"
   },
   {
     "location": "Movie · English · Current Year",
@@ -270,12 +276,6 @@
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/shameless_cd7e41.jpg"
   },
   {
-    "location": "Series · English · Trending",
-    "title": "South Park",
-    "author": "English",
-    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/southpark_7db461.jpg"
-  },
-  {
     "location": "Movie · English · Current Year",
     "title": "Spider-Man: Brand New Day",
     "author": "English",
@@ -304,6 +304,12 @@
     "title": "The Amazing World of Gumball",
     "author": "English",
     "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/theamazingworldofgum_448445.jpg"
+  },
+  {
+    "location": "Series · English · Currently Running",
+    "title": "The Big Bang Theory",
+    "author": "English",
+    "url_img": "https://unableeludemotto.github.io/PixivyWalls/images/thebigbangtheory_be90e3.jpg"
   },
   {
     "location": "Series · English · Trending",
