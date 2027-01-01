@@ -13,8 +13,8 @@ Automatically generated Netflix-style Android TV wallpapers.
 
 ## Statistics
 
-- Wallpapers: 81
-- Generated: 2026-12-31 19:38 UTC
+- Wallpapers: 80
+- Generated: 2027-01-01 05:52 UTC
 
 ## Data Source
 
